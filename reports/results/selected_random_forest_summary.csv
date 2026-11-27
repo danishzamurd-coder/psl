@@ -1,0 +1,2 @@
+Model,n_estimators,max_depth,min_samples_split,min_samples_leaf,class_weight,random_state,selected_threshold,validation_precision,validation_recall,validation_f1,validation_pr_auc
+Random Forest,200,20,10,5,balanced,42,0.5500000000000002,0.08491253644314868,0.31830601092896177,0.1340621403912543,0.08

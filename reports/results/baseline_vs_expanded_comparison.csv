@@ -1,0 +1,3 @@
+Model,Precision,Recall,F1-score,PR-AUC
+Baseline Logistic Regression,0.0652,0.4791,0.1148,0.0666
+Expanded Logistic Regression,0.0661764705882353,0.4955947136563877,0.1167618059159315,0.06519526638727817

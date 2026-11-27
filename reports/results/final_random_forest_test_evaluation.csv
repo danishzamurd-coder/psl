@@ -1,0 +1,2 @@
+model,threshold,precision,recall,f1_score,pr_auc,true_negatives,false_positives,false_negatives,true_positives,test_records,threshold_status
+Random Forest,0.55,0.09074277350896451,0.27312775330396477,0.13622631145289757,0.0787481822217124,13116,2485,660,248,16509,Provisional

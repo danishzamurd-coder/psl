@@ -1,0 +1,10 @@
+Experiment,Configuration,Precision,Recall,F1-score,PR-AUC
+Depth,max_depth=20,0.0772,0.4399,0.1314,0.08
+Split,min_samples_split=10,0.0772,0.4399,0.1314,0.08
+Leaf Size,min_samples_leaf=5,0.0772,0.4399,0.1314,0.08
+Split,min_samples_split=5,0.0772,0.4399,0.1314,0.08
+Leaf Size,min_samples_leaf=2,0.0768,0.4126,0.1294,0.0797
+Split,min_samples_split=20,0.0772,0.444,0.1315,0.0795
+Depth,max_depth=10,0.0811,0.418,0.1358,0.0792
+Depth,max_depth=15,0.078,0.429,0.132,0.079
+Leaf Size,min_samples_leaf=10,0.0763,0.4508,0.1305,0.0788
