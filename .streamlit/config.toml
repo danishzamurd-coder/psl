@@ -1,0 +1,8 @@
+# Optional: makes Streamlit's built-in widgets use the same dark-green theme as the app.
+[theme]
+base = "dark"
+primaryColor = "#D97706"
+backgroundColor = "#0B4A43"
+secondaryBackgroundColor = "#0F2F2B"
+textColor = "#FFFFFF"
+font = "sans serif"
